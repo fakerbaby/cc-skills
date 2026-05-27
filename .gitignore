@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python (in case anyone vendors helpers)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local Claude Code state — never commit
+.claude/settings.local.json
+.claude/cache/
+*.local
+
+# Secrets — defense in depth
+.env
+.env.*
+*.token
+secrets/
